@@ -1,0 +1,152 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding-top: 70px; 
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background-color: #002f4a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  color: white;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+   margin: 0 auto;   
+  padding: 0;
+}
+
+
+.site-title-link {
+  text-decoration: none;
+  flex: 1;
+}
+.site-title {
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff5722;
+}
+.logo-icon {
+  height: 35px;
+  margin-right: 0.5rem;
+}
+
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0 auto;
+  padding: 0;
+  align-items: center;
+  flex: 2 ;
+}
+
+.navbar-links li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.navbar-links li a:hover {
+    text-decoration: underline;
+}
+
+.signup-button {
+  margin-left: auto;
+
+}
+
+.signup-button a {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+  color: white;
+  padding: 0.5rem 1.2rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+/* .signup-button a:hover {
+  background: linear-gradient(to left, #da22ff, #9733ee);
+  transform: scale(1.05);
+} */
+
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+}
+
+.signup-mobile {
+  display: none;
+}
+
+/* ✅ Responsive */
+@media (max-width: 1000px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar-links {
+   flex-direction: column;
+   justify-content: center;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background: #002F4A;
+    padding: 1rem 0;
+    display: none;
+    flex: 2;
+  }
+
+  .navbar-links.open {
+    display: flex;
+  }
+  .signup-button a {
+    margin-top: 1rem;
+    width: 100%;
+    text-align: center;
+  }
+  .signup-button {
+    
+    display: none;
+  }
+
+   .signup-mobile {
+    margin-top: 1rem;
+    display: block;
+  }
+
+  .signup-mobile a {
+    background: #00bcd4;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+  }
+  /* .signup-button a {
+    display: block;
+    padding: 0.5rem 0;
+    width: 100%;
+    color: white;
+  } */
+}
